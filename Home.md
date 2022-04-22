@@ -1,2 +1,4 @@
 Welcome to the ZJU-IS wiki!
-快逃！
+
+## 信息专业选修课（主要基于培养方案）
+
